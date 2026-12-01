@@ -1,8 +1,8 @@
 cask "veqsql-free" do
   version "1.1.0"
-  sha256 "184b052e0245aba6f89b0e3c1ddd8ee1e29f3f8059327045543d315ccfac49a3"
+  sha256 "12d562583b8372630a177572da5574faa6aeaf609974d8db1baa8314cb00fb5e"
 
-  url "https://github.com/to-yamauchi/veqsql-releases/releases/download/v#{version}/VeqSQL_Free_#{version}_arm64.dmg"
+  url "https://github.com/to-yamauchi/veqsql-releases/releases/download/v#{version}/VeqSQL_Free_#{version}_arm64_20261201-update.dmg"
   name "VeqSQL Free"
   desc "Database client for macOS"
   homepage "https://github.com/to-yamauchi/veqsql-releases"
